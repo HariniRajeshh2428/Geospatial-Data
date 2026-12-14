@@ -1,0 +1,13 @@
+City,State,Latitude,Longitude,Sales,Orders,Existing_Stores
+Chennai,Tamil Nadu,13.0827,80.2707,185000,920,8
+Coimbatore,Tamil Nadu,11.0168,76.9558,142000,710,3
+Madurai,Tamil Nadu,9.9252,78.1198,98000,540,1
+Bengaluru,Karnataka,12.9716,77.5946,260000,1300,10
+Mysuru,Karnataka,12.2958,76.6394,88000,460,1
+Hyderabad,Telangana,17.385,78.4867,230000,1150,7
+Warangal,Telangana,17.9689,79.5941,76000,390,1
+Kochi,Kerala,9.9312,76.2673,155000,780,4
+Kozhikode,Kerala,11.2588,75.7804,112000,610,1
+Mumbai,Maharashtra,19.076,72.8777,310000,1550,12
+Pune,Maharashtra,18.5204,73.8567,205000,980,6
+Nashik,Maharashtra,19.9975,73.7898,72000,370,1
